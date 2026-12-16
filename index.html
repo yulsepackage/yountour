@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>윤투어 | 부산-대마도 여객선 발권 대행</title>
+  <meta name="description" content="부산에서 대마도(히타카츠·이즈하라)로 가는 여객선 승선권 발권 대행 전문 윤투어. 여행, 자전거 투어, 낚시 투어 승선권을 한 번에 준비해 드립니다.">
+  <meta property="og:title" content="윤투어 | 부산-대마도 여객선 발권 대행">
+  <meta property="og:description" content="여행·자전거·낚시 투어 승선권 발권 대행 전문">
+  <meta property="og:image" content="images/logo.jpg">
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* 인트로 화면: 이미 본 방문자나 특정 구역으로 바로 온 방문자는 건너뜁니다 */
+    try { if (sessionStorage.getItem("introSeen") || location.hash) document.documentElement.className = "no-intro"; } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== 인트로 화면 ===== -->
+  <div class="intro" id="intro">
+    <div class="intro-in">
+      <img src="images/logo.jpg" alt="윤투어 YOUN TOUR" class="intro-logo">
+      <p class="intro-route"><span>BUSAN</span><i></i><span>TSUSHIMA</span></p>
+      <p class="intro-title">부산과 대마도를 잇는<br>여객선 발권 파트너</p>
+      <button type="button" class="btn btn-accent" id="intro-enter">홈페이지 들어가기</button>
+    </div>
+  </div>
+
+  <!-- ===== 상단 메뉴 ===== -->
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="#top" class="logo"><img src="images/logo.jpg" alt="윤투어 YOUN TOUR"></a>
+      <button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="#about">회사 소개</a>
+        <a href="#service">서비스</a>
+        <a href="#route">항로 · 선사</a>
+        <a href="#process">발권 절차</a>
+        <a href="#minshuku">제휴 민숙</a>
+        <a href="#contact" class="nav-cta">문의하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== 첫 화면 ===== -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow">부산 – 대마도 여객선 발권 대행</p>
+          <h1>대마도 가는 배표,<br><em>윤투어</em>가 준비합니다</h1>
+          <p class="hero-sub">여행 · 자전거 투어 · 낚시 투어 승선권을<br>한 번에 발권해 드립니다.</p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn btn-accent">발권 문의하기</a>
+            <a href="#route" class="btn btn-ghost">운항 선사 보기</a>
+          </div>
+        </div>
+
+        <div class="ticket" aria-hidden="true">
+          <div class="ticket-top"><span>BOARDING PASS</span><span>승선권</span></div>
+          <div class="ticket-route">
+            <div><strong>BUSAN</strong><span>부산항국제여객터미널</span></div>
+            <svg viewBox="0 0 48 48"><path d="M5 30h38l-5 9H10l-5-9zM12 30V20h24v10M18 20v-7h12v7M24 13V7"/></svg>
+            <div class="t-right"><strong>TSUSHIMA</strong><span>대마도</span></div>
+          </div>
+          <div class="ticket-cut"></div>
+          <div class="ticket-bottom">
+            <div><span>도착 항구</span><strong>히타카츠 · 이즈하라</strong></div>
+            <div class="t-right"><span>발권</span><strong>윤투어</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="facts">
+          <li><strong>3<small>곳</small></strong><span>거래 선사</span></li>
+          <li><strong>2<small>곳</small></strong><span>대마도 도착 항구</span></li>
+          <li><strong>여행 · 자전거 · 낚시</strong><span>투어별 발권 대행</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 회사 소개 ===== -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="about">
+          <div class="about-photo"><div class="slides" id="about-slides"></div></div>
+          <div class="about-text">
+            <p class="label">ABOUT</p>
+            <h2>대마도 뱃길,<br>발권은 윤투어가 맡습니다</h2>
+            <p class="lead">윤투어는 부산에서 대마도로 떠나는 여행객의 여객선 승선권 발권을 대행하는 여행사입니다.</p>
+            <p class="about-body">부산–대마도 항로를 운항하는 세 선사와 거래하며, 일반 여행객은 물론 자전거 투어와 낚시 투어 손님까지 일정에 맞는 배편을 찾아 발권해 드립니다. 대마도 현지 낚시 민숙의 손님 발권도 함께 맡고 있습니다.</p>
+          </div>
+        </div>
+
+        <ul class="strengths">
+          <li><span>01</span><h3>운항 선사 3곳과 거래</h3><p>스타라인 · 대아고속해운 · 팬스타의 승선권을 한곳에서 발권합니다.</p></li>
+          <li><span>02</span><h3>대마도 두 항구 모두</h3><p>히타카츠항과 이즈하라항, 목적지에 맞는 배편을 안내합니다.</p></li>
+          <li><span>03</span><h3>현지 낚시 민숙 제휴</h3><p>대마도 낚시 민숙과 연계해 출조객의 발권을 대행합니다.</p></li>
+          <li><span>04</span><h3>여행 목적별 발권</h3><p>일반 여행 · 자전거 투어 · 낚시 투어에 맞춰 준비합니다.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 서비스 ===== -->
+    <section class="section section-tint" id="service">
+      <div class="wrap">
+        <p class="label">SERVICE</p>
+        <h2>어떤 여행이든, 배표는 윤투어에서</h2>
+        <p class="lead">대마도를 찾는 목적에 맞춰 승선권 발권을 대행합니다.</p>
+
+        <div class="cards cards-3">
+          <article class="card">
+            <div class="icon">
+              <svg viewBox="0 0 48 48"><path d="M24 43s13-11.6 13-22a13 13 0 0 0-26 0c0 10.400 13 22 13 22z"/><circle cx="24" cy="21" r="4.500"/></svg>
+            </div>
+            <h3>일반 여행</h3>
+            <p>개인 · 가족 · 단체 여행객의 왕복 승선권을 일정에 맞춰 발권해 드립니다.</p>
+          </article>
+          <article class="card">
+            <div class="icon">
+              <svg viewBox="0 0 48 48"><circle cx="11" cy="32" r="7"/><circle cx="37" cy="32" r="7"/><path d="M11 32l8-15h11l7 15M19 17l7 15M16 13h6M30 17l-2-5h5"/></svg>
+            </div>
+            <h3>자전거 투어</h3>
+            <p>자전거를 싣고 떠나는 라이딩 여행객의 승선권 발권을 도와드립니다.</p>
+          </article>
+          <article class="card">
+            <div class="icon">
+              <svg viewBox="0 0 48 48"><path d="M6 26c6-9 16-11 24-6l10-6-3 10 3 10-10-6c-8 5-18 3-24-2z"/><circle cx="15" cy="24" r="1.500"/></svg>
+            </div>
+            <h3>낚시 투어</h3>
+            <p>대마도 현지 낚시 민숙과 연계하여 출조객의 승선권을 발권해 드립니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 항로 · 선사 ===== -->
+    <section class="section" id="route">
+      <div class="wrap">
+        <p class="label">ROUTE</p>
+        <h2>부산에서 대마도까지</h2>
+        <p class="lead">부산항국제여객터미널에서 출발해 대마도의 두 항구로 들어갑니다.</p>
+
+        <div class="route">
+          <div class="port">
+            <span class="port-tag">출발</span>
+            <strong>부산항국제여객터미널</strong>
+            <span class="port-sub">대한민국 부산</span>
+          </div>
+          <div class="route-line" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M5 30h38l-5 9H10l-5-9zM12 30V20h24v10M18 20v-7h12v7M24 13V7"/></svg>
+          </div>
+          <div class="port-group">
+            <div class="port">
+              <span class="port-tag tag-accent">도착</span>
+              <strong>히타카츠항</strong>
+              <span class="port-sub">대마도 북부</span>
+            </div>
+            <div class="port">
+              <span class="port-tag tag-accent">도착</span>
+              <strong>이즈하라항</strong>
+              <span class="port-sub">대마도 남부</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title">윤투어 거래 선사</h3>
+        <!-- 선사 목록은 js/data.js 에서 고칩니다 -->
+        <div class="cards cards-3" id="carrier-list"></div>
+        <p class="note">※ 운항 일정과 요금은 선사 사정과 기상에 따라 달라질 수 있습니다. 정확한 내용은 문의해 주세요.</p>
+      </div>
+    </section>
+
+    <!-- ===== 발권 절차 ===== -->
+    <section class="section section-tint" id="process">
+      <div class="wrap">
+        <p class="label">PROCESS</p>
+        <h2>발권은 이렇게 진행됩니다</h2>
+        <p class="lead">전화나 카카오톡 한 번이면 충분합니다.</p>
+
+        <ol class="steps">
+          <li><span class="step-no">1</span><h3>문의</h3><p>여행 날짜와 인원, 원하시는 항구를 알려 주세요.</p></li>
+          <li><span class="step-no">2</span><h3>일정 · 요금 안내</h3><p>가능한 선박과 시간, 요금을 확인해 안내해 드립니다.</p></li>
+          <li><span class="step-no">3</span><h3>승객 정보 전달</h3><p>발권에 필요한 여권 정보를 보내 주세요.</p></li>
+          <li><span class="step-no">4</span><h3>발권 완료</h3><p>예약 내역을 받아 출발 당일 터미널에서 승선하시면 됩니다.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 제휴 민숙 ===== -->
+    <section class="section" id="minshuku">
+      <div class="wrap">
+        <p class="label">PARTNER</p>
+        <h2>제휴 낚시 민숙</h2>
+        <p class="lead">대마도 현지 낚시 민숙과 함께합니다. 민숙 손님의 승선권 발권을 윤투어가 맡고 있습니다.</p>
+        <!-- 민숙 목록은 js/data.js 에서 추가합니다 -->
+        <div class="cards cards-3" id="minshuku-list"></div>
+      </div>
+    </section>
+
+    <!-- ===== 문의 ===== -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <p class="label label-light">CONTACT</p>
+        <h2>발권 문의</h2>
+        <p class="lead">날짜와 인원만 알려 주시면 빠르게 안내해 드립니다.</p>
+
+        <div class="contact-grid">
+          <a class="contact-item" id="c-phone-link" href="#">
+            <span class="contact-k">전화</span>
+            <strong id="c-phone"></strong>
+          </a>
+          <a class="contact-item" id="c-kakao-link" href="#">
+            <span class="contact-k">카카오톡</span>
+            <strong id="c-kakao"></strong>
+          </a>
+          <div class="contact-item">
+            <span class="contact-k">상담 시간</span>
+            <strong id="c-hours"></strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 하단 정보 ===== -->
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <img src="images/logo.jpg" alt="윤투어" class="footer-logo">
+      <div class="footer-info">
+        <p><span id="f-name"></span> · 대표 <span id="f-ceo"></span> · 사업자등록번호 <span id="f-biz"></span></p>
+        <p>주소 <span id="f-addr"></span></p>
+        <p>전화 <span id="f-phone"></span> · 이메일 <span id="f-email"></span></p>
+        <p class="copy">© <span id="f-year"></span> YOUN TOUR. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
