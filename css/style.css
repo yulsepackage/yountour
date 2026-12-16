@@ -200,6 +200,12 @@ a.contact-item[href]:hover { background: rgba(255, 255, 255, .12); }
 .contact-k { display: block; font-size: 14px; font-weight: 700; color: var(--sky); margin-bottom: 6px; }
 .contact-item strong { font-size: 23px; font-weight: 800; }
 
+.contact-item.copyable { cursor: pointer; }
+.contact-item.copyable:hover { background: rgba(255, 255, 255, .12); }
+.contact-item.copyable .contact-k::after { content: " · 누르면 복사"; font-weight: 500; color: #8FA9BB; }
+.toast { position: fixed; left: 50%; bottom: 32px; z-index: 90; transform: translate(-50%, 20px); background: #fff; color: var(--navy); font-weight: 700; font-size: 15px; padding: 13px 22px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0, 0, 0, .3); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; max-width: calc(100% - 32px); }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
 /* ── 하단 ── */
 .footer { background: #071E30; color: #9FB6C5; font-size: 14px; padding: 40px 0; }
 .footer-in { display: flex; gap: 32px; align-items: flex-start; }

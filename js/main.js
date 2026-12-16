@@ -115,12 +115,39 @@
   setText("c-kakao", c.kakao);
   setText("c-hours", c.hours);
   var phoneLink = document.getElementById("c-phone-link");
-  if (phoneLink && c.phone) phoneLink.href = "tel:" + c.phone.replace(/[^0-9+]/g, "");
+  /* 휴대폰에서는 누르면 전화 연결, PC에서는 번호 복사 */
+  var isPhone = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+  function toast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) { t = el("div", "toast"); t.id = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(function () { t.classList.remove("show"); }, 2200);
+  }
+  function copyOnClick(node, text, label) {
+    node.setAttribute("role", "button");
+    node.setAttribute("tabindex", "0");
+    node.classList.add("copyable");
+    function run(e) {
+      e.preventDefault();
+      var done = function () { toast(label + " 복사되었습니다: " + text); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { toast(text); });
+      } else { toast(text); }
+    }
+    node.addEventListener("click", run);
+    node.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") run(e); });
+  }
+  if (phoneLink && c.phone) {
+    if (isPhone) phoneLink.href = "tel:" + c.phone.replace(/[^0-9+]/g, "");
+    else { phoneLink.removeAttribute("href"); copyOnClick(phoneLink, c.phone, "전화번호가"); }
+  }
   var kakaoLink = document.getElementById("c-kakao-link");
   if (kakaoLink) {
     var k = safeLink(c.kakaoLink);
     if (k) { kakaoLink.href = k; kakaoLink.target = "_blank"; kakaoLink.rel = "noopener"; }
-    else kakaoLink.removeAttribute("href");
+    else { kakaoLink.removeAttribute("href"); if (c.kakao) copyOnClick(kakaoLink, c.kakao, "카카오톡 ID가"); }
   }
   setText("f-name", c.name);
   setText("f-ceo", c.ceo);
