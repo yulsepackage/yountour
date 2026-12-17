@@ -157,6 +157,15 @@
   setText("f-email", c.email);
   setText("f-year", String(new Date().getFullYear()));
 
+  /* 따라다니는 문의하기 버튼: 문의 구역이 보일 때는 숨깁니다 */
+  var fab = document.getElementById("fab");
+  var contactSec = document.getElementById("contact");
+  if (fab && contactSec && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      fab.classList.toggle("hide", entries[0].isIntersecting);
+    }, { threshold: 0.25 }).observe(contactSec);
+  }
+
   /* 모바일 메뉴 */
   var btn = document.querySelector(".menu-btn");
   var nav = document.querySelector(".nav");
